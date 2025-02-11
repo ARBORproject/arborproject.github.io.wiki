@@ -10,7 +10,7 @@ However, a large, distributed effort certainly requires careful coordination. Ho
 By no means am I the right person to answer these questions, but I would like to offer a starting point.
 Namely, I suggest a procedure akin to "merge-sort" -- to decompose and distribute research questions and tasks, and "merge" findings until we reach a point in which we understand how reasoning models work.
 
-## North Star Questions.
+## North Star Question.
 
 > How does R1 do reasoning?
 
@@ -60,7 +60,7 @@ Though I would also like to point out that if the inner mechanisms and represent
 ### Why do we want "toy models"?
 
 There are two arguments I'll list:
-1. We may want to disentangle a specific reasoning behavior from R1's general behavior. 
+1. We may want to disentangle a specific reasoning behavior from R1's behavior. 
 Some of the reasoning capabilities demonstrated by R1 necessitates a mix of skills, such as knowledge retrieval. Being able to compute the force between two objects requires the model to know the right equation for gravitational force in the first place, in addition to the correct gravitational constant. In a setting where we just want to know what a "search mechanism" looks like, studying a model trained on a single search task may be sufficient (this last point is an open question itself btw - do all "search mechanisms" look alike for all RL'ed reasoning models?).
 2. Not all of us are math olympiads. To Chris Wendler's point - reverse-engineering a model is hard enough. I don't want to debug how a model solves a math question that I don't even understand!
 
@@ -76,6 +76,7 @@ While "merging" findings, we may run into discrepancies that must be resolved --
 
 ## Risks: Blind men and an elephant.
 
+(Credit: Chris Wendler)
 Our suggested approach puts scaleability of open collaboration at its heart, which is not without its risks.
 In particular, our decomposed, distributed effort may result in a reenactment of the parable of the [blind men and an elephant](https://en.wikipedia.org/wiki/Blind_men_and_an_elephant).
 
@@ -93,6 +94,7 @@ Certainly, we have to be mindful of how our toy settings relate to the north sta
 
 ## Risks: The blind leading the blind.
 
+(Credit: Jacob Andreas)
 Are the proposed set of decomposed research questions the correct set of questions to be asking?
 When pitching a question to a broad audience (which may include, say, junior researchers), there's always the risk of misleading an entire sub-community.
 However, this is why we believe in the open-source, open-collaboration community.
