@@ -10,6 +10,8 @@ However, a large, distributed effort certainly requires careful coordination. Ho
 By no means am I the right person to answer these questions, but I would like to offer a starting point.
 Namely, I suggest a procedure akin to "merge-sort" -- to decompose and distribute research questions and tasks, and "merge" findings until we reach a point in which we understand how reasoning models work.
 
+# Divide-and-Conquer: Leveraging Toy Models
+
 ## North Star Question.
 
 > How does R1 do reasoning?
@@ -99,5 +101,6 @@ Are the proposed set of decomposed research questions the correct set of questio
 When pitching a question to a broad audience (which may include, say, junior researchers), there's always the risk of misleading an entire sub-community.
 However, this is why we believe in the open-source, open-collaboration community.
 Research questions should be constantly re-evaluated and re-prioritized -- not by just a select few, but by the entire community.
+
 
 
