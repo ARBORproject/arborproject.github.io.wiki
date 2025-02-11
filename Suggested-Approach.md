@@ -31,7 +31,7 @@ In the context of reasoning, perhaps there are obvious components that many of u
 To be clear, I am not necessarily claiming that these should be our set of decomposed north star questions, but I think they are a reasonable starting point.
 I also imagine that the rest of the community will shape and evolve our set of decomposed north star questions, hopefully in a highly organized structure.
 
-## Decomposing reasoning behavior: Building **simplified** yet **faithful** *abstractions*.
+## Decomposing reasoning behavior: Building **simplified** yet **faithful** abstractions.
 
 So we can decompose our research question. But we might be able to decompose (and distribute efforts) even further!
 Given a mysterious phenomenon, one potential strategy to better understand it is to reproduce the phenomenon in a **simplified** yet **faithful** setting, and to understand the simplified setting deeply.
