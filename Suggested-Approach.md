@@ -5,9 +5,10 @@ Author: Andrew Lee
 Perhaps the rapid improvement of reasoning abilities in language models (o1, o3, DeepSeek variants, etc.) has caught multiple people by surprise. It certainly has for me. As someone interested in interpretability, my immediate questions were all something along the lines of ``How does it [blank]!?''
 
 I suspect I am not the only one, which is perhaps why we are launching an initiative like Arbor in the first place.
-However, a large, distributed effort certainly requires careful coordination. How do we minimize duplicate efforts? How do we identify the most important research questions? The lowest hanging fruits? How do we scale gracefully?
+However, a large, distributed effort certainly requires careful coordination. How do we minimize duplicate efforts? How do we identify the most important research questions? The lowest hanging fruits? **How do we scale gracefully?**
 
-By no means are we the most suitable researchers to answer these questions, but we would like to offer a starting point.
+By no means am I the right person to answer these questions, but I would like to offer a starting point.
+Namely, I suggest a procedure akin to "merge-sort" -- to decompose and distribute research questions and tasks, and "merge" findings until we reach a point in which we understand how reasoning models work.
 
 ## North Star Questions.
 
@@ -67,8 +68,9 @@ To be clear, not every question necessitates a toy model.
 And every finding from a toy model should be compared to that of a general reasoning model like R1.
 
 
-
-
+Concretely, what I am suggesting is that per (a set of) research question(s), we design and build a (set of) task(s) that can be distributed and studied in collaboration.
+The resulting process is akin to merge-sort: each of the intermediate steps can be distributed (designing suitable tasks, training models, interpreting models) and findings can be "merged".
+While "merging" findings, we may run into discrepancies that must be resolved -- which can also lead to a set of distributed tasks.
 
 
 
@@ -76,6 +78,7 @@ And every finding from a toy model should be compared to that of a general reaso
 
 Our suggested approach puts scaleability of open collaboration at its heart, which is not without its risks.
 In particular, our decomposed, distributed effort may result in a reenactment of the parable of the [blind men and an elephant](https://en.wikipedia.org/wiki/Blind_men_and_an_elephant).
+
 ![image](https://github.com/user-attachments/assets/a3cad59c-66d8-4ae8-8854-af7d559bdb67)
 (Image source: [Wikipedia](https://en.wikipedia.org/wiki/Blind_men_and_an_elephant))
 
@@ -93,6 +96,6 @@ Certainly, we have to be mindful of how our toy settings relate to the north sta
 Are the proposed set of decomposed research questions the correct set of questions to be asking?
 When pitching a question to a broad audience (which may include, say, junior researchers), there's always the risk of misleading an entire sub-community.
 However, this is why we believe in the open-source, open-collaboration community.
-Research questions should be constantly re-evaluated and re-prioritized. 
+Research questions should be constantly re-evaluated and re-prioritized -- not by just a select few, but by the entire community.
 
 
