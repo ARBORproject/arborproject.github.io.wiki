@@ -20,6 +20,8 @@ Here we pose a few research questions that are on our minds. We are hoping commu
 
 * What capabilities pre-exist in base models (and perhaps enhanced with RL), and what capabilities are an emergence from RL?
 
+* How do concept representations differ between the pre-distillation base model (e.g. Llama 7B) and the distilled model? 
+
 * Is the base model (Deepseek-V3) also capable of solving the task when prompted with R1’s CoTs that led the R1 to the correct result?
 
 * If we find elements of reasoning in R1 (lookahead etc.) can we trace some of them back to the base model (e.g., as a mechanism to do better in next-token prediction)?
