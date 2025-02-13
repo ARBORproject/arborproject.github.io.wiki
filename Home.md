@@ -8,6 +8,7 @@ Anyone can contribute to our Wiki - it is meant to be self-organizing and we hop
 Some starting points: 
 * [[People]] in the project
 * [[Research Questions]] Here's what the community wants to know! Add your own question, or peruse for interesting project ideas.
+* [[Interesting Examples]] Add examples of interesting phenomena, reasoning traces, etc.
 * Annotated [[Bibliography]] of relevant papers
 
 
