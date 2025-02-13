@@ -9,7 +9,7 @@ However, a large, distributed effort certainly requires careful coordination. Ho
 
 By no means am I the right person to answer these questions, but I would like to offer a starting point.
 Namely, I suggest a few ways to leverage open collaboration and scale:
-1. Divide-and-Conquer: One approach is to attempt "merge-sort" -- to decompose and distribute research questions and tasks, and "merge" findings until we reach a point in which we understand how reasoning models work.
+1. Divide-and-Conquer: One approach is to attempt "merge-sort" -- to decompose and distribute research questions and tasks, and "merge" findings until we reach a point in which we understand how reasoning models work. One way of distributing in this manner is to build a suite of "toy-models".
 2. "Atlas" of R1: Another approach is to aggregate and widely release a dissection of R1. Researchers have done this before, with [genome browsers](https://www.ncbi.nlm.nih.gov/gdv), [Activation Atlas](https://distill.pub/2019/activation-atlas/), and most recently [Neuronpedia with SAEs](https://docs.neuronpedia.org/). Aggregating and releasing a similar atlas of R1 can allow anyone to find patterns and form ideas.
 3. Repository of resources - data, software: Finally, researchers can work together to construct useful resources. This is not limited to model checkpoints and experiments. For instance, together we could craft new datasets with rich annotations, or even more broadly, a open-source annotation tool. With enough contributors, something that would have taken weeks can hopefully take a few days.
 
