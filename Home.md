@@ -7,7 +7,6 @@ Anyone can contribute to our Wiki - it is meant to be self-organizing and we hop
 
 Some starting points: 
 * [[People]] in the project.
-* [[Credit and Authorship (DRAFT)]] for notes on how we plan on determining authorship.
 * Annotated [[Bibliography]] of relevant papers.
 
 
