@@ -7,4 +7,5 @@
 * **Dmitrii Troitskii**. Independent (Previously @ NDIF and BauLab). Interested in more rigorous approaches towards interpretability.
 * **Fernanda Viégas**. At Harvard Insight+Interaction Lab. Interested in AI interpretability in general and, more specifically, in finding useful ways to bring interpretability to Human-AI Interaction. 
 * **Martin Wattenberg**. At Harvard Insight+Interaction Lab. Interested in geometric approaches to interpretability, and ways for people to control AI output
+* **Melanie Weber**. At Harvard Geometric Machine Learning Group. Interested in leveraging geometric structure in data for the design of efficient and interpretable machine learning methods.
 * **Chris Wendler**. At Northeastern University's Interpretable Deep Learning Lab. Post-doc interested in deep learning and mechanistic interpretability
