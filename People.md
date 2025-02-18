@@ -1,6 +1,6 @@
 # People
 
-**Please add your name and an intro. Let's order alphabetically (Last Name)!**
+**Please add your name and an intro. (Let's order alphabetically by last name)**
 * **Clément Dumas**, Neel Nanda MATS stream (prev EPFL), interested in applying model diffing to AI safety/
 * **Andrew Lee**. At Harvard Insight+Interaction Lab. Post-doc fellow, interested in neural network representations!
 * **Victoria Li**. Harvard BA/MS student interested in interp/representations/control! 
