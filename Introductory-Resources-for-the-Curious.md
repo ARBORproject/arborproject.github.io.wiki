@@ -1,4 +1,4 @@
-A collection of introductory resources, like interactive colab notebooks and tutorials. This is the right place for getting started with tinkering with language models.
+This is the right place for getting started with tinkering with language models. You will find a collection of introductory resources, such as interactive colab notebooks and tutorials. 
 
 ## Small experiments on hacking model behavior
 - [**Thought Token Forcing**](https://colab.research.google.com/github/davidbau/dsthoughts/blob/main/thought_token_forcing.ipynb) Modify model behavior by prefilling a part of it's answer.
