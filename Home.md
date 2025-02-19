@@ -7,7 +7,7 @@ Anyone can contribute to our Wiki - it is meant to be self-organizing and we hop
 
 Some starting points: 
 * [[People]] in the project.
-* [[Interesting Examples]] Add examples of interesting phenomena, reasoning traces, etc.
+* [[Suggested Approach]] Our thoughts on how to approach research on reasoning models.
 * Annotated [[Bibliography]] of relevant papers.
 
 
