@@ -10,4 +10,7 @@ Some starting points:
 * [[Suggested Approach]] Our thoughts on how to approach research on reasoning models.
 * Annotated [[Bibliography]] of relevant papers.
 
+Also:
+* We track projects in the [Discussion](https://github.com/ArborProject/arborproject.github.io/discussions) section. Please browse through this list to get a sense of ongoing work, and find projects you might potentially want to join.
+
 
