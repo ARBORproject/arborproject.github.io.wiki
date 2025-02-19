@@ -1,5 +1,3 @@
-# Introductory Experiments and Tutorials
-
 A collection of introductory resources, like interactive colab notebooks and tutorials. This is the right place for getting started with tinkering with language models.
 
 ## Small experiments on hacking model behavior
