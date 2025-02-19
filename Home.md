@@ -1,4 +1,4 @@
-# Welcome to the Arbor wiki!
+# Welcome to the ARBOR wiki!
 
 The ARBOR project is an open research collaboration to analyze the reasoning behavior of generative AI models.
 
