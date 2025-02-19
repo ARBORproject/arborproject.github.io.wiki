@@ -7,6 +7,7 @@
 * **Clément Dumas**, Neel Nanda MATS stream (prev EPFL), interested in applying model diffing to AI safety/
 * **Andrew Lee**. At Harvard Insight+Interaction Lab. Post-doc fellow, interested in neural network representations!
 * **Victoria Li**. Harvard BA/MS student interested in interp/representations/control! 
+* **Can Rager**. Incoming PhD student at David Bau's Interpretable Deep Learning Lab. Interested in AI auditing and mechanistic interpretability.
 * **Naomi Saphra**. Kempner Research Fellow at Harvard. Interested in understanding how reasoning develops and detecting its failure modes through internal representations.
 * **Dmitrii Troitskii**. Independent (Previously @ NDIF and BauLab). Interested in more rigorous approaches towards interpretability.
 * **Fernanda Viégas**. At Harvard Insight+Interaction Lab. Interested in AI interpretability in general and, more specifically, in finding useful ways to bring interpretability to Human-AI Interaction. 
