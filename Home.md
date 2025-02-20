@@ -6,8 +6,9 @@ The Wiki is meant for community members to contribute their findings and to trac
 Anyone can contribute to our Wiki - it is meant to be self-organizing and we hope to see it evolve organically!
 
 Some starting points: 
-* [[People]] in the project.
+* [[People]] participating in the project.
 * [[Suggested Approach]] Our thoughts on how to approach research on reasoning models.
+* [[Observations]] index page: if you have an interesting observation, add it here. Or browse the page to look for ideas that might turn into full-fledged research questions.
 * Annotated [[Bibliography]] of relevant papers.
 
 Also:
