@@ -6,6 +6,7 @@
 * **Jannik Brinkmann**. PhD student interested in mechanistic interpretability. Previously visiting student at David Bau's Interpretable Deep Learning Lab.
 * **Niv Cohen**. Research Scientist (Postdoc) at New York University. Interested in AI Safety, anomaly detection, and disentanglement.
 * **Clément Dumas**, Neel Nanda MATS stream (prev EPFL), interested in applying model diffing to AI safety/
+* **Matthew Kowal**. Researcher at FAR AI, and PhD candidate at York University (Toronto). Interested in both theoretical aspects and practical applications of interpretability and AI Safety.
 * **Andrew Lee**. At Harvard Insight+Interaction Lab. Post-doc fellow, interested in neural network representations!
 * **Victoria Li**. Harvard BA/MS student interested in interp/representations/control! 
 * **Can Rager**. Incoming PhD student at David Bau's Interpretable Deep Learning Lab. Interested in AI auditing and mechanistic interpretability.
