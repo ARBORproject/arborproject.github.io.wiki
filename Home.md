@@ -9,6 +9,7 @@ Some starting points:
 * [[People]] participating in the project.
 * [[Suggested Approach]] Our thoughts on how to approach research on reasoning models.
 * [[Observations]] index page: if you have an interesting observation, add it here. Or browse the page to look for ideas that might turn into full-fledged research questions.
+* [[Interesting Reasoning Trace Examples]]: If you have a weird example of reasoning output, document it here.
 * Annotated [[Bibliography]] of relevant papers.
 
 Also:
