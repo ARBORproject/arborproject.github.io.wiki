@@ -4,6 +4,7 @@
 * **David Atkinson**. PhD student at Northeastern University's Interpretable Deep Learning Lab, interested in mechanistic interpretability.
 * **David Bau**. Northeastern University Professor, directs the Interpretable Deep Learning Lab and NDIF.
 * **Jannik Brinkmann**. PhD student interested in mechanistic interpretability. Previously visiting student at David Bau's Interpretable Deep Learning Lab.
+* **Katrina Brown**. BA/MS student at Harvard interested in control, fairness, representations.
 * **Niv Cohen**. Research Scientist (Postdoc) at New York University. Interested in AI Safety, anomaly detection, and disentanglement.
 * **Clément Dumas**, Neel Nanda MATS stream (prev EPFL), interested in applying model diffing to AI safety/
 * **Matthew Kowal**. Researcher at FAR AI, and PhD candidate at York University (Toronto). Interested in both theoretical aspects and practical applications of interpretability and AI Safety.
