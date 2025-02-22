@@ -24,3 +24,7 @@ Possible conclusions:
 
 Broader thoughts:
 - Is there a continuum between direct guessing and utilizing the chain of thought to solve a problem? E.g. in this case, it outputs some nonsense then guesses. In the case of other models, it appears to utilize the CoT in an essential way in order to come to an answer (evidenced by the peak performance being higher when CoT is allowed). But could we ever see a model that outputs some sort of reasonable explanation, but then totally ignores it and guesses - the performance of the model on individual questions would be uncorrelated with whether its explanation was reasonable for those questions, or perhaps just test if the performance doesn't drop when CoT is masked?
+
+# Conversation area
+
+**Martin**: Thank you for this write-up! It's interesting how there seem to be two issues here: parsing the notation, and solving the actual Go puzzle. I wonder if there's a tension, where CoT is less necessary for parsing than solving? One question I have is whether there are very small puzzles where parsing is somehow easier (maybe fewer chances for mistakes) or whether in general there's a way to tease out the difference between the parse/solve tasks? One thing I take from your write-up is the question of classifying tasks as "reasoning-intensive" vs. not, and maybe this is a source of crisp examples. If you want to pursue any of this in public, consider adding project to the [ARBOR Discussions page](https://github.com/ARBORproject/arborproject.github.io/discussions).
