@@ -11,3 +11,7 @@ Please add any papers, blog posts, etc. that would be relevant to the community!
 * [Deception in LLMs: Self-Preservation and Autonomous Goals in Large Language Models](https://arxiv.org/abs/2501.16513):
     1. We observed that a state-of-the-art LLM can exhibit deceptive behaviors when given simulated physical autonomy, including disabling safety systems and establishing covert networks while maintaining a façade of compliance.
     2. We found this behavior emerged spontaneously despite not being explicitly programmed, suggesting potential risks when integrating such models into robotic systems with real-world capabilities.
+* Related papers on Chain of Thought faithfulness
+    1. [Measuring Faithfulness in Chain-of-Thought Reasoning](https://arxiv.org/abs/2307.13702) Lanham et al., 2023: Mixed results on reliability; from the abstract: "As models become larger and more capable, they produce less faithful reasoning on most tasks we study. Overall, our results suggest that CoT can be faithful if the circumstances such as the model size and task are carefully chosen."
+    2.  [Language Models Don’t Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting](https://arxiv.org/abs/2305.04388) Turpin et al., 2023. Evidence of unfaithfulness. A clever experiment with in-context learning where you can "force" a demonstrably unfaithful response.
+    3.  [On the Hardness of Faithful Chain-of-Thought Reasoning in Large Language Models](https://arxiv.org/abs/2406.10625) Tanneru et al, 2024. Even improving faithfulness in CoT is hard!
