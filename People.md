@@ -13,6 +13,7 @@
 * **Can Rager**. Incoming PhD student at David Bau's Interpretable Deep Learning Lab. Interested in AI auditing and mechanistic interpretability.
 * **Naomi Saphra**. Kempner Research Fellow at Harvard. Interested in understanding how reasoning develops and detecting its failure modes through internal representations.
 * **Sigurd Schacht**. COAI Research - AI Safety, Interpretability. Interested in understanding reasoning models - especially reasoning in latent space and behavior analysis.
+* **Kunvar Thaman**. Standard Intelligence. Macnine learning engineer - focused on architecture search and meta learning research. Also excited about mech interp and learning interesting representations in NNs.
 * **Dmitrii Troitskii**. Independent (Previously @ NDIF and BauLab). Interested in more rigorous approaches towards interpretability.
 * **Fernanda Viégas**. At Harvard Insight+Interaction Lab. Interested in AI interpretability in general and, more specifically, in finding useful ways to bring interpretability to Human-AI Interaction. 
 * **Martin Wattenberg**. At Harvard Insight+Interaction Lab. Interested in geometric approaches to interpretability, and ways for people to control AI output
