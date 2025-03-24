@@ -12,7 +12,7 @@
 * **Andrew Lee**. At Harvard Insight+Interaction Lab. Post-doc fellow, interested in neural network representations!
 * **Victoria Li**. Harvard BA/MS student interested in interp/representations/control! 
 * **Can Rager**. Incoming PhD student at David Bau's Interpretable Deep Learning Lab. Interested in AI auditing and mechanistic interpretability.
-* **Shivam Raval**. PhD student in Physics at Harvard Insight+Interaction Lab. Interested in explaining and visualizing clustering structures in high-dimensional data and interpreting latent activation in frontier AI models.
+* **Shivam Raval**. PhD student in Physics at Harvard Insight+Interaction Lab. Interested in explaining and visualizing clustering structures in high-dimensional data and interpreting latent activations in frontier AI models.
 * **Naomi Saphra**. Kempner Research Fellow at Harvard. Interested in understanding how reasoning develops and detecting its failure modes through internal representations.
 * **Sigurd Schacht**. COAI Research - AI Safety, Interpretability. Interested in understanding reasoning models - especially reasoning in latent space and behavior analysis.
 * **Kunvar Thaman**. Standard Intelligence. Macnine learning engineer - focused on architecture search and meta learning research. Also excited about mech interp and learning interesting representations in NNs.
