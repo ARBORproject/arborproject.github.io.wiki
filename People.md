@@ -8,6 +8,7 @@
 * **Niv Cohen**. Research Scientist (Postdoc) at New York University. Interested in AI Safety, anomaly detection, and disentanglement.
 * **Trevor DePodesta**. PhD student at Harvard Insight+Interaction Lab. Interested in interpretability for ethical Human-AI Interaction.
 * **Clément Dumas**, Neel Nanda MATS stream (prev EPFL), interested in applying model diffing to AI safety/
+* **Fangyuan Yu**, Senior AI Researcher at Thoughtworks. Interested in compression and emergence.
 * **Matthew Kowal**. Researcher at FAR AI, and PhD candidate at York University (Toronto). Interested in both theoretical aspects and practical applications of interpretability and AI Safety.
 * **Andrew Lee**. At Harvard Insight+Interaction Lab. Post-doc fellow, interested in neural network representations!
 * **Victoria Li**. Harvard BA/MS student interested in interp/representations/control! 
