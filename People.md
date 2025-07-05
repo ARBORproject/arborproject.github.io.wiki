@@ -23,3 +23,4 @@
 * **Melanie Weber**. At Harvard Geometric Machine Learning Group. Interested in leveraging geometric structure in data for the design of efficient and interpretable machine learning methods.
 * **Chris Wendler**. At Northeastern University's Interpretable Deep Learning Lab. Post-doc interested in deep learning and mechanistic interpretability
 * **Brian Zhou**. BA/MS student at Harvard interested in interpretability and cognition.
+* **Gouki Minegishi**. PhD student at the University of Tokyo, interested in neural network interpretability.
