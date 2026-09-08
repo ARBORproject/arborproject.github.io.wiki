@@ -2,6 +2,7 @@
 
 **Please add your name and an intro. (Let's order alphabetically by last name)**
 * **David Atkinson**. PhD student at Northeastern University's Interpretable Deep Learning Lab, interested in mechanistic interpretability.
+* **Parth Anand** Researcher at MIT CSAIL's Kellis Lab. Interested in Mechanistic Interpretability.
 * **David Bau**. Northeastern University Professor, directs the Interpretable Deep Learning Lab and NDIF.
 * **Jannik Brinkmann**. PhD student interested in mechanistic interpretability. Previously visiting student at David Bau's Interpretable Deep Learning Lab.
 * **Katrina Brown**. BA/MS student at Harvard interested in control, fairness, representations.
